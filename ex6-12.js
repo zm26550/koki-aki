@@ -1,4 +1,4 @@
 function imgchange1() 
-{document.getElementById('logo').src='./image/switch on.png';}
+{document.getElementById('logo1').src='./image/switch on.png';}
 function imgchange2() 
-{document.getElementById('logo').src='./image/switch off.png';}
+{document.getElementById('logo1').src='./image/switch off.png';}
