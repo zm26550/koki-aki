@@ -1,3 +1,6 @@
-img.
-imagechange
-{width: 500px; height: 200px;}
+function imgchange11() {
+  const img = document.getElementById('logo2');
+  img.src = './image/julove.jpg';
+  img.style.width = '500px';
+  img.style.height = '200px';
+}
