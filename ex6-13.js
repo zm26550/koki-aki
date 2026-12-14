@@ -1,4 +1,4 @@
 function imgchange11() 
-{document.getElementById('logo2').src = './image/julove.jpg';}
+{document.getElementById('logo2').src = './image/warm.png';}
 function imgchange22() 
-{document.getElementById('logo2').src = './image/josai.jpg';}
+{document.getElementById('logo2').src = './image/cool.png';}
