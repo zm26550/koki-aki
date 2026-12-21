@@ -7,3 +7,4 @@ function bmi() {
   var result = w / (h = h);
 
   alert(result.toFixed(2));
+}
