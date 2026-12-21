@@ -1,4 +1,4 @@
-function gazoChange() {
+function imgchange1111() {
 
   //画像を変更する
   document.getElementById("logo4").src="./image/jiu.png";
