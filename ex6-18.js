@@ -7,9 +7,9 @@ function gazoChange() {
   setTimeout("mes()", 3000);
 
 }
+
 function mes() {
 
   //元の画像に戻す
   document.getElementById("logo4").src="./image/ju.png";
 }
-
