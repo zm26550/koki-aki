@@ -1,2 +1,2 @@
 function
-mes() {alert("3秒経ちました！");}
+mes1() {alert("3秒経ちました！");}
