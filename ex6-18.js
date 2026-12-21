@@ -11,5 +11,5 @@ function gazoChange() {
 function mes() {
 
   //元の画像に戻す
-  document.getElementById("logo4").src="./image/ju.png";
+  document.getElementById("logo4").src="./image/ju.jpg";
 }
